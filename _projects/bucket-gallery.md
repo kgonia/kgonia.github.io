@@ -17,7 +17,8 @@ and the AI runs on the phone.
 - **Search:** by meaning and by text in images, in 36 languages. It also finds
   similar photos.
 - **Hands off your photos:** it never moves or changes them.
-- **Tidy:** old receipts and tickets fade after 30 days.
+- **Tidy:** receipts and tickets older than 30 days grey out, so you can
+  review them.
 - **Requirements:** Android 12 or newer, on a phone with more than 4 GB of RAM.
   The AI model, about 400 MB, arrives through Google Play.
 
