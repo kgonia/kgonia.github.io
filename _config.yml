@@ -22,6 +22,17 @@ author:
   huggingface: SearchingMan
   kofi: michelangelofussion
 
+# Apps I build — listed under the profile in the sidebar.
+tools:
+  - name: Brulion
+    tagline: Free in-browser image generator
+    url: https://brulion.si/
+    icon: fa-solid fa-palette
+  - name: Bucket Gallery
+    tagline: Offline screenshot search for Android
+    url: https://codeloom.pl/bucket-gallery/
+    icon: fa-brands fa-android
+
 # Analytics — privacy-friendly traffic tracking via GoatCounter (free).
 # 1. Sign up at https://www.goatcounter.com/ and pick a code (your subdomain).
 # 2. Put just that code below (e.g. if your dashboard is kgonia.goatcounter.com, use "kgonia").

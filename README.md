@@ -27,6 +27,7 @@ Edit `_config.yml`:
 - `author.email`, `author.linkedin`, `author.twitter` — fill in your handles
   (leave a value blank to hide that link). `author.github` is set to `kgonia`.
 - `navigation` — add/reorder top-menu items.
+- `tools` — apps listed under "Tools I build" in the sidebar (name, tagline, url, Font Awesome icon).
 
 ## Add a talk
 

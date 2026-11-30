@@ -29,5 +29,16 @@
         <li><a href="https://ko-fi.com/{{ site.author.kofi }}" rel="noopener"><i class="fa-solid fa-mug-hot fa-fw"></i><span>Ko-fi</span></a></li>
       {% endif %}
     </ul>
+
+    {% if site.tools and site.tools.size > 0 %}
+      <div class="author-tools">
+        <h3 class="author-tools-title">Tools I build</h3>
+        <ul class="author-links">
+          {% for tool in site.tools %}
+            <li><a href="{{ tool.url }}"><i class="{{ tool.icon }} fa-fw"></i><span>{{ tool.name }} <small>{{ tool.tagline }}</small></span></a></li>
+          {% endfor %}
+        </ul>
+      </div>
+    {% endif %}
   </div>
 </aside>

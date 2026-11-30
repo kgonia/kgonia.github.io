@@ -2,7 +2,7 @@
 layout: default
 title: Projects
 permalink: /projects/
-description: Open-source and side projects by Krzysztof Gonia.
+description: Models, tools and side projects by Krzysztof Gonia.
 ---
 
 A few things I've built.
