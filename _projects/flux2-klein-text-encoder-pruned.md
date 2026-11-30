@@ -55,3 +55,7 @@ Base on the left, pruned on the right. The last three rows test text rendering:
 ![Base vs pruned comparison grid: eight prompts covering painting, illustration, photo and text rendering styles]({{ '/assets/images/projects/flux2-klein-grid.jpg' | relative_url }})
 
 - **Model:** [SearchingMan/FLUX.2-klein-9B-Text-Encoder-Pruned-5.1B on Hugging Face](https://huggingface.co/SearchingMan/FLUX.2-klein-9B-Text-Encoder-Pruned-5.1B)
+
+If you'd like to try the smaller FLUX.2 Klein 4B without setting up Python or
+ComfyUI, [Brulion, my free in-browser image generator](https://brulion.si/),
+runs it on your own GPU, including editing by instruction.

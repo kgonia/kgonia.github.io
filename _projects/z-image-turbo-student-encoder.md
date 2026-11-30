@@ -25,3 +25,7 @@ quantized student should be even more VRAM-efficient.
 
 - **Model:** [SearchingMan/Z-Image-Turbo-student-adapter on Hugging Face](https://huggingface.co/SearchingMan/Z-Image-Turbo-student-adapter)
 - **Write-up:** [r/StableDiffusion discussion](https://www.reddit.com/r/StableDiffusion/comments/1t71hvm/i_finetuned_qwen317b_to_imitate_original_zimage/)
+
+If you'd like to try Z-Image Turbo without setting up Python or ComfyUI,
+[Brulion, my free in-browser image generator](https://brulion.si/), runs it on
+your own GPU.
